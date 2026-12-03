@@ -1,0 +1,13 @@
+# Puzzle inputs must not be shared publicly (see https://adventofcode.com/2026/about)
+input.txt
+days/**/input*.txt
+
+# AoC session cookie
+.session
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
